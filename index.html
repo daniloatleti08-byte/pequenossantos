@@ -6,7 +6,7 @@
 <title>Pequenos Santos, Grandes Obras · 120 obras sacras para colorir</title>
 <meta name="description" content="120 obras sacras para imprimir e colorir pelas letras, com história e oração curtinha. Para crianças de 4 a 10 anos.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,600&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
 <style>
 /* ---------- base ---------- */
 :root {
@@ -213,6 +213,173 @@ dialog::backdrop { background: rgb(16 24 50 / .86); }
 #a-oferta { scroll-margin-top: 8px; }
 .recusa { display: block; padding: 12px 4px 2px; font-size: 14.5px; }
 .garantias li { white-space: nowrap; font-size: clamp(14px, 4.2vw, 16px); }
+
+/* ===== identidade Pequenos Santos: vitral, papel creme, dourado sacro ===== */
+:root{
+  --uva:#1b2a5e; --uva-noite:#101c42; --pitanga:#9c3b2e; --tangerina:#b34a2e;
+  --tangerina-sombra:#7e3018; --dourado:#c19a2e; --dourado-claro:#e8cf8a;
+  --pessego:#faf1dc; --lilas:#eef0f8; --linha:#e6d9ba; --texto-suave:#5d6178;
+  --titulo:"Fraunces",Georgia,serif; --raio:22px;
+}
+body{background:linear-gradient(180deg,#e9dfc6,#dccdaa)}
+main{background:linear-gradient(180deg,#fffdf6,#fff 220px)}
+h1,h2,h3{letter-spacing:-.01em}
+h2{font-size:clamp(26px,7.6vw,34px);font-weight:900}
+h2::after{content:"";display:block;width:64px;height:5px;margin:12px auto 0;border-radius:99px;
+  background:linear-gradient(90deg,var(--pitanga) 0 33%,var(--dourado) 33% 66%,var(--uva) 66%)}
+.prazo{background:linear-gradient(90deg,var(--uva-noite),var(--uva),var(--uva-noite));color:var(--dourado-claro);
+  letter-spacing:.02em;border-bottom:3px solid var(--dourado)}
+.abertura{background:
+  radial-gradient(420px 240px at 50% -60px,rgb(232 207 138/.55),transparent 70%),
+  linear-gradient(var(--pessego),#fffdf6 72%)}
+.marca{font-size:26px;font-weight:900}
+.marca::before{content:"✝";display:grid;place-items:center;width:38px;height:38px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;
+  background:linear-gradient(180deg,var(--dourado-claro),var(--dourado));color:var(--uva-noite);font-size:19px;
+  box-shadow:0 3px 10px rgb(193 154 46/.45)}
+.abertura h1{font-size:clamp(29px,8.4vw,38px);font-weight:900}
+.abertura>img{width:min(100%,430px);margin-inline:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 42%;
+  border-radius:999px 999px 26px 26px;border:5px solid #fff;
+  outline:2px solid var(--dourado);outline-offset:-12px;
+  box-shadow:0 22px 44px rgb(27 42 94/.28),0 6px 16px rgb(156 59 46/.18)}
+.etiqueta-preco strong{color:var(--pitanga)}
+.acao{border-radius:18px;background:linear-gradient(180deg,#c15536,var(--tangerina));
+  box-shadow:0 5px 0 var(--tangerina-sombra),0 14px 26px rgb(179 74 46/.30)}
+.acao--contorno{background:#fffdf6;box-shadow:inset 0 0 0 2px var(--uva)}
+mark{background:linear-gradient(transparent 58%,#f3d98b 58%)}
+.vantagens li{background:#fff;border:1.5px solid var(--linha);box-shadow:0 8px 20px rgb(27 42 94/.08)}
+.vantagens li:nth-child(4n+2),.vantagens li:nth-child(4n+3){background:#fdf6e3}
+.bloco--lilas{background:linear-gradient(180deg,#eef0f8,#f7f3e6)}
+.bloco--pessego{background:linear-gradient(180deg,#faf1dc,#fff6e0)}
+.folha{border:2px solid var(--linha);border-radius:16px;box-shadow:0 10px 24px rgb(27 42 94/.12)}
+.folha span{font-family:var(--titulo);font-size:15px}
+.caminho li::before{background:linear-gradient(180deg,var(--dourado-claro),var(--dourado));color:var(--uva-noite);
+  box-shadow:0 6px 14px rgb(193 154 46/.4)}
+.cavalete{border:2px solid var(--linha);box-shadow:0 18px 38px rgb(27 42 94/.16)}
+.colagem img{border:4px solid #fff;box-shadow:0 12px 26px rgb(27 42 94/.18)}
+.colagem img:nth-child(1){border-radius:90px 90px 18px 18px}
+.colagem img:nth-child(4){border-radius:18px 18px 90px 90px}
+.pontos li{border:1.5px solid var(--linha);box-shadow:0 6px 16px rgb(27 42 94/.07);text-align:left}
+.presentes li{border:1.5px solid var(--linha);box-shadow:0 12px 28px rgb(27 42 94/.12)}
+.ordem{color:var(--dourado);text-transform:uppercase;letter-spacing:.08em}
+.soma{background:linear-gradient(90deg,var(--uva-noite),var(--uva));border:2px solid var(--dourado)}
+.pacote{box-shadow:0 14px 32px rgb(27 42 94/.12)}
+.pacote--cheio{border:3px solid var(--dourado);box-shadow:0 20px 44px rgb(193 154 46/.28)}
+.fita{background:linear-gradient(90deg,var(--pitanga),#b34a2e);border-radius:99px;padding:6px 16px}
+.valor{color:var(--pitanga)}
+.sala{background:#fdf6e3;border:1.5px dashed var(--dourado)}
+.cena{background:linear-gradient(180deg,var(--uva),var(--uva-noite));border:2px solid var(--dourado)}
+.cena strong{color:var(--dourado-claro)}
+.duvidas details{border-bottom:2px solid var(--linha)}
+.rodape{background:linear-gradient(180deg,var(--uva-noite),#0a1230);border-top:4px solid var(--dourado)}
+.compra{border-top:3px solid var(--dourado);background:#fffdf6}
+.descer{background:var(--uva)}
+.sorteio{border:3px solid var(--dourado)}
+
+/* ===== acabamento premium: letras, cores, botões e efeitos ===== */
+body{background:
+  radial-gradient(600px 300px at 50% -80px,rgb(232 207 138/.5),transparent 70%),
+  linear-gradient(180deg,#ece0c4,#d9c9a2)}
+main{box-shadow:0 0 60px rgb(16 28 66/.28)}
+h1,h2,h3{font-optical-sizing:auto}
+h2{font-size:clamp(28px,8vw,36px);line-height:1.12}
+h2::after{width:84px;height:6px;box-shadow:0 2px 6px rgb(193 154 46/.35)}
+h3{font-weight:700}
+.apoio{font-size:16.5px;line-height:1.55}
+.bloco{padding:46px 20px;gap:20px}
+.bloco--lilas{background:
+  radial-gradient(360px 180px at 85% 0,rgb(232 207 138/.35),transparent 70%),
+  linear-gradient(180deg,#e9edf9,#f8f2e2)}
+.bloco--pessego{background:
+  radial-gradient(360px 180px at 15% 0,rgb(255 255 255/.7),transparent 70%),
+  linear-gradient(180deg,#faf1dc,#fff3d6)}
+.prazo{background:linear-gradient(90deg,var(--uva-noite),#27408c,var(--pitanga),#27408c,var(--uva-noite));
+  background-size:220% 100%;animation:vitral 9s ease-in-out infinite}
+@keyframes vitral{0%,100%{background-position:0 0}50%{background-position:100% 0}}
+.abertura{padding:18px 20px 40px;gap:18px}
+.marca{font-size:27px;text-shadow:0 1px 0 #fff}
+.abertura h1{font-size:clamp(31px,8.8vw,40px);line-height:1.1}
+.abertura>img{box-shadow:0 28px 54px rgb(27 42 94/.32),0 8px 20px rgb(156 59 46/.22)}
+.etiqueta-preco strong{font-size:52px;text-shadow:0 2px 0 rgb(232 207 138/.8)}
+.garantias li::before{background:linear-gradient(180deg,#3f9a63,var(--agua));box-shadow:0 3px 8px rgb(46 125 79/.4)}
+
+/* botões premium com brilho varrendo */
+.acao{position:relative;overflow:hidden;isolation:isolate;
+  background:linear-gradient(180deg,#cf6240,#b34a2e 55%,#9c3b2e);
+  box-shadow:0 6px 0 var(--tangerina-sombra),0 18px 34px rgb(179 74 46/.38),inset 0 1px 0 rgb(255 255 255/.45);
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;
+  animation:pulsar 2.6s ease-in-out infinite}
+.acao::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(115deg,transparent 30%,rgb(255 255 255/.5) 50%,transparent 70%);
+  transform:translateX(-130%);animation:brilho 3.4s ease-in-out infinite}
+@keyframes brilho{0%,55%{transform:translateX(-130%)}85%,100%{transform:translateX(130%)}}
+@keyframes pulsar{0%,100%{filter:brightness(1)}50%{filter:brightness(1.07)}}
+.acao:hover,.acao:focus-visible{transform:translateY(-2px);filter:brightness(1.06);
+  box-shadow:0 8px 0 var(--tangerina-sombra),0 24px 40px rgb(179 74 46/.45),inset 0 1px 0 rgb(255 255 255/.5)}
+.acao:active{transform:translateY(4px);box-shadow:0 2px 0 var(--tangerina-sombra),0 10px 20px rgb(179 74 46/.35)}
+.acao--contorno{background:linear-gradient(180deg,#fffdf6,#faf1dc);animation:none;
+  box-shadow:inset 0 0 0 2px var(--uva),0 10px 22px rgb(27 42 94/.14)}
+.acao--contorno::after{display:none}
+.compra{background:rgb(255 253 246/.88);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+  box-shadow:0 -10px 30px rgb(22 32 63/.25)}
+.compra .acao{animation:none;box-shadow:0 4px 0 var(--tangerina-sombra),0 12px 24px rgb(179 74 46/.35)}
+.descer{background:linear-gradient(180deg,#27408c,var(--uva));border:2px solid var(--dourado);
+  box-shadow:0 12px 28px rgb(16 28 66/.45);animation:flutuar 2.2s ease-in-out infinite}
+@keyframes flutuar{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+
+/* cards e imagens com elevação */
+.vantagens li,.presentes li,.pontos li,.pacote,.folha,.cavalete,.sala li{
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.vantagens li:hover,.presentes li:hover,.pontos li:hover,.sala li:hover{
+  transform:translateY(-4px);border-color:var(--dourado);box-shadow:0 18px 36px rgb(27 42 94/.18)}
+.folha:hover{transform:translateY(-4px) scale(1.015);border-color:var(--dourado)}
+.presentes img,.colagem img,.cena img,.sala li img{transition:transform .5s ease}
+.presentes li:hover img,.colagem img:hover,.cena:hover img{transform:scale(1.045)}
+.colagem{overflow:visible}
+.colagem img{overflow:hidden}
+.ordem{display:inline-block;background:linear-gradient(90deg,var(--dourado-claro),#f6e3ac);
+  color:#7a5c10;border-radius:99px;padding:3px 10px}
+.gratis{background:linear-gradient(90deg,#dff2e4,#eef8f0);border-radius:8px;padding:2px 8px}
+.selo{background:linear-gradient(90deg,var(--dourado-claro),#f6e3ac);color:#7a5c10;
+  box-shadow:0 4px 12px rgb(193 154 46/.35)}
+.caminho li::before{border:3px solid #fff;outline:2px solid var(--dourado)}
+.tela{border-radius:18px;overflow:hidden;box-shadow:inset 0 0 0 2px var(--linha)}
+.tela::after{background:linear-gradient(180deg,#cf6240,#9c3b2e);color:#fff;
+  border:3px solid var(--dourado-claro);box-shadow:0 8px 20px rgb(156 59 46/.5);line-height:40px}
+.miniaturas button{transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.miniaturas button:hover{transform:translateY(-3px)}
+.miniaturas button[aria-pressed="true"]{border-color:var(--dourado);box-shadow:0 8px 18px rgb(193 154 46/.4)}
+
+/* planos premium */
+.pacote--simples{background:linear-gradient(180deg,#fff,#fffdf6)}
+.pacote--cheio{background:linear-gradient(180deg,#fffdf6,#fdf3d8);
+  border:3px solid var(--dourado);box-shadow:0 26px 54px rgb(193 154 46/.38),0 10px 24px rgb(27 42 94/.16)}
+.pacote--cheio:hover{transform:translateY(-4px)}
+.fita{background:linear-gradient(90deg,#8c3421,var(--pitanga),#cf6240);
+  box-shadow:0 8px 18px rgb(156 59 46/.45);letter-spacing:.02em}
+.valor{font-size:56px;text-shadow:0 2px 0 rgb(232 207 138/.8)}
+.sala{background:linear-gradient(180deg,#fdf6e3,#faf1dc)}
+.cena{box-shadow:0 18px 38px rgb(16 28 66/.35)}
+.soma{box-shadow:0 14px 30px rgb(16 28 66/.3)}
+
+/* FAQ suave */
+.duvidas details{transition:background .25s ease;border-radius:14px;padding-inline:8px}
+.duvidas details[open]{background:#fffdf6;box-shadow:0 10px 24px rgb(27 42 94/.1)}
+.duvidas summary::after{transition:transform .25s ease}
+.duvidas details[open] summary::after{transform:rotate(180deg)}
+.duvidas p{animation:abrir .35s ease}
+@keyframes abrir{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.sorteio{box-shadow:0 30px 70px rgb(16 28 66/.5)}
+.rodape{background:
+  radial-gradient(360px 160px at 50% 0,rgb(193 154 46/.28),transparent 70%),
+  linear-gradient(180deg,var(--uva-noite),#0a1230)}
+
+/* reveal ao rolar */
+.revelar{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.revelar.visivel{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .revelar{opacity:1;transform:none}
+}
 </style>
 <!-- Pixel da Meta: coloque o número do seu pixel entre as aspas de PIXEL_ID. Vazio, não rastreia nada. -->
 <script>
@@ -231,7 +398,7 @@ if (PIXEL_ID) {
 
   <header class="abertura">
     <div class="marca"><div>Pequenos Santos, <span>Grandes Obras</span></div></div>
-    <img src="img/poster-topo-santos.jpg" width="1100" height="825" alt="Pequenos Santos, Grandes Obras: 120 obras sacras para colorir pelas letras">
+    <img src="img/hero-pequenos-santos.jpg" width="562" height="1000" alt="Mãe e filha colorindo juntas, de perto, a ficha de Nossa Senhora Aparecida">
     <h1>Seu filho conhece Jesus, Maria e os santos enquanto pinta</h1>
     <p class="apoio">120 obras sacras para imprimir e colorir pelas letras, com história e oração curtinha em cada ficha.</p>
     <div class="etiqueta-preco">
@@ -565,6 +732,23 @@ const guarda = {
       pixel('trackCustom', 'GanhouRoleta');
     }, 4700);
   }, { once: true });
+}
+
+/* Reveal suave ao rolar */
+{
+  const alvos = todos('.bloco > *, .vantagens li, .presentes li, .pacote, .cena, .pontos li');
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) {
+    /* sem animação: tudo visível */
+  } else {
+    for (const alvo of alvos) alvo.classList.add('revelar');
+    const vigia = new IntersectionObserver(entradas => {
+      for (const entrada of entradas) if (entrada.isIntersecting) {
+        entrada.target.classList.add('visivel');
+        vigia.unobserve(entrada.target);
+      }
+    }, { threshold: .12, rootMargin: '0px 0px -40px' });
+    for (const alvo of alvos) vigia.observe(alvo);
+  }
 }
 
 /* Dificulta salvar as imagens */
