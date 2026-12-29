@@ -10,17 +10,18 @@
 <style>
 /* ---------- base ---------- */
 :root {
-  --uva: #1d2f66;
-  --uva-noite: #16203f;
-  --agua: #22694a;
+  --uva: #1e2f6b; /* azul-marinho: confiança e reverência */
+  --uva-noite: #14213d;
+  --agua: #2e7d4f; /* verde só em selos de confiança/preço */
   --agua-clara: #e6f1ea;
-  --pitanga: #9e2b2f;
-  --tangerina: #f0b93a;
-  --tangerina-sombra: #b27d12;
-  --pessego: #fbf1da;
-  --lilas: #eef2f9;
-  --linha: #d6dbe8;
-  --texto-suave: #525c76;
+  --pitanga: #a63d2f; /* terracota suave: destaques */
+  --tangerina: #b84a32; /* CTA terracota: ação sem gritar */
+  --dourado: #c9a227; /* dourado: detalhes sacros */
+  --tangerina-sombra: #8c3421;
+  --pessego: #fbf3e2; /* creme papel */
+  --lilas: #e9eef7; /* véu azul-marinho bem claro */
+  --linha: #e3d9c3;
+  --texto-suave: #5b6378;
   --titulo: "Baloo 2", sans-serif;
   --raio: 20px;
 }
@@ -30,7 +31,7 @@ html { scroll-behavior: smooth; }
 html:has(dialog[open]) { overflow: hidden; }
 body {
   margin: 0;
-  background: #dfe5f1;
+  background: #e8dfca; /* moldura quente ao redor da página */
   color: var(--uva-noite);
   font: 500 16px/1.5 "Nunito", sans-serif;
   text-align: center;
@@ -54,7 +55,7 @@ del { color: #6b7284; }
 .nota { font-size: 12.5px; color: var(--texto-suave); }
 .acao {
   display: block; width: 100%; border: 0; border-radius: 16px; padding: 16px 8px; cursor: pointer;
-  background: var(--tangerina); color: var(--uva-noite); box-shadow: 0 5px 0 var(--tangerina-sombra);
+  background: var(--tangerina); color: #fff; box-shadow: 0 5px 0 var(--tangerina-sombra);
   font: 700 clamp(15px, 4.6vw, 19px)/1.2 var(--titulo); text-align: center; text-decoration: none;
 }
 .acao:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--tangerina-sombra); }
@@ -364,7 +365,7 @@ if (PIXEL_ID) {
         </ul>
       </div>
       <p class="valor">R$ 67<small>Você paga uma vez só</small></p>
-      <a class="acao" id="comprar-completa" href="https://pay.cakto.com.br/ao39zah_1555836">Quero a Galeria Completa 👉</a>
+      <a class="acao" id="comprar-completa" href="#checkout-completa-67">Quero a Galeria Completa 👉</a>
       <p class="nota">🛡️ 7 dias de garantia · Impressão ilimitada</p>
       <p class="nota">📩 Produto 100% digital: você recebe o PDF por e-mail e imprime em casa. Nada é enviado pelo correio.</p>
     </article>
@@ -437,9 +438,9 @@ if (PIXEL_ID) {
     <h3>Galeria Completa por R$ 47</h3>
     <p>São só <strong>R$ 10</strong> a mais que a Essencial, com os <strong>9 bônus</strong> e as <strong>4 coleções extras</strong>.</p>
     <p class="valor"><small>De <del>R$ 67</del> por</small>R$ 47</p>
-    <a class="acao" href="https://pay.cakto.com.br/34xm7nk">Quero a Completa por R$ 47</a>
+    <a class="acao" href="#checkout-roleta-47">Quero a Completa por R$ 47</a>
   </div>
-  <a class="recusa" href="https://pay.cakto.com.br/526qzfm">Continuar com a Essencial por R$ 37</a>
+  <a class="recusa" href="#checkout-essencial-37">Continuar com a Essencial por R$ 37</a>
 </dialog>
 
 <script>
