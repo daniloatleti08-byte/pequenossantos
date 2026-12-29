@@ -410,6 +410,35 @@ h2{font-size:clamp(27px,7.8vw,35px);line-height:1.18}
 .banner-checks li{border:1.5px solid rgb(232 207 138/.85);border-radius:99px;padding:4px 11px;
   font-size:12.5px;font-weight:700;color:#fff;background:rgb(16 28 66/.45);backdrop-filter:blur(4px)}
 .banner-checks li::before{content:"✓ ";color:var(--dourado-claro);font-weight:700}
+/* ===== banner explicativo + esteira automática das obras ===== */
+.banner-120{width:min(100%,460px);margin:6px auto 14px;border-radius:26px;overflow:hidden;
+  border:4px solid #fff;outline:2px solid var(--dourado);outline-offset:-11px;
+  box-shadow:0 28px 54px rgb(27 42 94/.3),0 10px 22px rgb(156 59 46/.18)}
+.banner-120 img{width:100%;height:auto;display:block}
+.hero-apoio{width:min(100%,460px);margin:16px auto 0;border-radius:24px;overflow:hidden;
+  border:4px solid #fff;box-shadow:0 18px 38px rgb(27 42 94/.24)}
+.hero-apoio img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:50% 32%;display:block}
+.hero-apoio figcaption{padding:10px 14px;background:var(--uva-noite);color:#f3e5bd;
+  font-size:13.5px;font-weight:700;text-align:center}
+.esteira{margin:18px -20px 4px;overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);
+  mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.esteira-trilha{display:flex;align-items:center;gap:14px;width:max-content;padding:10px 7px;
+  animation:esteira-rola 46s linear infinite;will-change:transform}
+.esteira:hover .esteira-trilha,.esteira:active .esteira-trilha{animation-play-state:paused}
+@keyframes esteira-rola{to{transform:translateX(-50%)}}
+.esteira figure{flex:0 0 auto;background:#fff;border:2px solid var(--linha);border-radius:16px;
+  overflow:hidden;box-shadow:0 12px 26px rgb(27 42 94/.16);margin:0}
+.esteira figure.grande{width:min(74vw,340px)}
+.esteira figure.pequena{width:min(46vw,205px)}
+.esteira img{width:100%;aspect-ratio:600/424;object-fit:cover;display:block}
+.esteira figcaption{padding:8px 10px;font-family:var(--titulo);font-size:15px;color:var(--uva);
+  text-align:center;background:#fff}
+.esteira figure.grande figcaption{font-size:17px}
+@media (prefers-reduced-motion:reduce){
+  .esteira{overflow-x:auto}
+  .esteira-trilha{animation:none}
+}
 </style>
 <!-- Pixel da Meta: coloque o número do seu pixel entre as aspas de PIXEL_ID. Vazio, não rastreia nada. -->
 <script>
@@ -428,25 +457,21 @@ if (PIXEL_ID) {
 
   <header class="abertura">
     <div class="marca"><div>Pequenos Santos, <span>Grandes Obras</span></div></div>
-    <figure class="banner">
-      <img src="img/hero-pequenos-santos.jpg" width="562" height="1000" alt="Mãe e filha colorindo juntas, de perto, a ficha de Nossa Senhora Aparecida">
-      <figcaption class="banner-texto">
-        <span class="banner-selo">120 obras sacras para colorir pelas letras</span>
-        <h1>Seu filho conhece Jesus, Maria e os santos enquanto pinta</h1>
-        <p>História e oração curtinha em cada ficha, em PDF para imprimir em casa.</p>
-        <ul class="banner-checks">
-          <li>4 a 10 anos</li>
-          <li>Impressão ilimitada</li>
-          <li>7 dias de garantia</li>
-        </ul>
-      </figcaption>
+    <figure class="banner-120">
+      <img src="img/banner-120-obras.jpg" width="1080" height="1350" alt="120 obras sacras, fichas para colorir pelas letras, para crianças de 4 a 10 anos, com 9 bônus">
     </figure>
+    <h1>120 obras sacras para colorir e imprimir</h1>
+    <p class="apoio">Seu filho pinta pelas letras e conhece Jesus, Maria e os santos, com a história e uma oração curtinha em cada ficha.</p>
     <a class="acao" href="#a-oferta" id="acao-topo">Quero as 120 obras sacras 👉</a>
     <ul class="garantias">
-      <li>PDF no seu e-mail logo após a compra</li>
-      <li>Imprima quantas vezes quiser</li>
+      <li>Chega no seu e-mail na hora</li>
+      <li>Imprime em casa quantas vezes quiser</li>
       <li>Para crianças de 4 a 10 anos</li>
     </ul>
+    <figure class="hero-apoio">
+      <img src="img/hero-pequenos-santos.jpg" width="562" height="1000" loading="lazy" alt="Mãe e filha colorindo juntas, de perto, a ficha de Nossa Senhora Aparecida">
+      <figcaption>Um momento de fé e lápis de cor em família</figcaption>
+    </figure>
     <p class="centro"><a class="elo" href="#folhas">👀 Ver as fichas por dentro</a></p>
     <p class="nota centro">🔒 Pix ou cartão · 7 dias de garantia</p>
     <ul class="vantagens">
@@ -469,6 +494,35 @@ if (PIXEL_ID) {
       <button class="folha" type="button" data-ampliar="img/miniaturas/070-arca-de-noe.jpg"><img src="img/miniaturas/070-arca-de-noe.jpg" width="600" height="424" loading="lazy" alt=""><span>A Arca de Noé</span></button>
       <button class="folha" type="button" data-ampliar="img/antes-anunciacao.jpg"><img src="img/antes-anunciacao.jpg" width="1000" height="706" loading="lazy" alt=""><span>A Anunciação</span></button>
     </div>
+    <div class="esteira" aria-label="Obras da coleção rolando automaticamente">
+      <div class="esteira-trilha">
+        <figure class="grande"><img src="img/antes-anunciacao.jpg" width="600" height="424" loading="lazy" alt="A Anunciação"><figcaption>A Anunciação</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/044-nossa-senhora-aparecida.jpg" width="600" height="424" loading="lazy" alt="Nossa Senhora Aparecida"><figcaption>Nossa Senhora Aparecida</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/070-arca-de-noe.jpg" width="600" height="424" loading="lazy" alt="A Arca de Noé"><figcaption>A Arca de Noé</figcaption></figure>
+        <figure class="grande"><img src="img/miniaturas/024-ultima-ceia-leonardo.jpg" width="600" height="424" loading="lazy" alt="A Última Ceia"><figcaption>A Última Ceia</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/048-sao-francisco-passaros.jpg" width="600" height="424" loading="lazy" alt="São Francisco e os Passarinhos"><figcaption>São Francisco e os Passarinhos</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/004-nascimento-jesus-giotto.jpg" width="600" height="424" loading="lazy" alt="O Nascimento de Jesus"><figcaption>O Nascimento de Jesus</figcaption></figure>
+        <figure class="grande"><img src="img/miniaturas/041-madona-sistina-anjinhos.jpg" width="600" height="424" loading="lazy" alt="Madona Sistina"><figcaption>Madona Sistina</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/066-criacao-de-adao-maos.jpg" width="600" height="424" loading="lazy" alt="A Criação de Adão"><figcaption>A Criação de Adão</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/091-primeira-missa-brasil.jpg" width="600" height="424" loading="lazy" alt="Primeira Missa no Brasil"><figcaption>Primeira Missa no Brasil</figcaption></figure>
+        <figure class="grande"><img src="img/depois-aparecida.jpg" width="600" height="424" loading="lazy" alt="Aparecida pintada a lápis"><figcaption>Aparecida pintada a lápis</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/045-nossa-senhora-de-guadalupe.jpg" width="600" height="424" loading="lazy" alt="Nossa Senhora de Guadalupe"><figcaption>Nossa Senhora de Guadalupe</figcaption></figure>
+        <figure class="pequena"><img src="img/miniaturas/007-adoracao-magos-botticelli.jpg" width="600" height="424" loading="lazy" alt="Adoração dos Magos"><figcaption>Adoração dos Magos</figcaption></figure>
+        <figure class="grande" aria-hidden="true"><img src="img/antes-anunciacao.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>A Anunciação</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/044-nossa-senhora-aparecida.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>Nossa Senhora Aparecida</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/070-arca-de-noe.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>A Arca de Noé</figcaption></figure>
+        <figure class="grande" aria-hidden="true"><img src="img/miniaturas/024-ultima-ceia-leonardo.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>A Última Ceia</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/048-sao-francisco-passaros.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>São Francisco e os Passarinhos</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/004-nascimento-jesus-giotto.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>O Nascimento de Jesus</figcaption></figure>
+        <figure class="grande" aria-hidden="true"><img src="img/miniaturas/041-madona-sistina-anjinhos.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>Madona Sistina</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/066-criacao-de-adao-maos.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>A Criação de Adão</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/091-primeira-missa-brasil.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>Primeira Missa no Brasil</figcaption></figure>
+        <figure class="grande" aria-hidden="true"><img src="img/depois-aparecida.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>Aparecida pintada a lápis</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/045-nossa-senhora-de-guadalupe.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>Nossa Senhora de Guadalupe</figcaption></figure>
+        <figure class="pequena" aria-hidden="true"><img src="img/miniaturas/007-adoracao-magos-botticelli.jpg" width="600" height="424" loading="lazy" alt=""><figcaption>Adoração dos Magos</figcaption></figure>
+      </div>
+    </div>
+    <p class="nota centro">Passe o dedo ou o mouse para pausar e olhar de perto</p>
   </section>
 
   <!-- RELATOS: quando tiver depoimentos reais e autorizados, coloque a seção aqui (classe "relato"). -->
