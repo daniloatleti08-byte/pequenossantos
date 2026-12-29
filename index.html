@@ -174,7 +174,7 @@ time { font-variant-numeric: tabular-nums; font-weight: 800; }
 .rodape { background: var(--uva-noite); color: #ccd4e6; font-size: 12.5px; padding: 26px 20px 120px; display: grid; gap: 10px; }
 
 /* ---------- barra de compra ---------- */
-.compra { position: fixed; inset: auto 0 0; z-index: 5; margin-inline: auto; max-width: 520px; padding: 9px 14px 12px; background: #fff; border-top: 3px solid var(--tangerina); box-shadow: 0 -6px 20px rgb(22 32 63 / .18); display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: center; transition: translate .3s, visibility .3s; }
+.compra { position: fixed; inset: auto 0 0; z-index: 5; margin-inline: auto; max-width: 520px; padding: 9px 14px 12px; background: #fff; border-top: 3px solid var(--tangerina); box-shadow: 0 -6px 20px rgb(22 32 63 / .18); display: grid; grid-template-columns: 1fr; align-items: center; transition: translate .3s, visibility .3s; }
 .compra.guardada { translate: 0 110%; visibility: hidden; }
 .compra p { text-align: center; font-size: 12px; line-height: 1.25; color: var(--texto-suave); }
 .compra p strong { display: block; font: 700 21px/1.1 var(--titulo); color: var(--agua); white-space: nowrap; }
@@ -441,11 +441,6 @@ if (PIXEL_ID) {
         </ul>
       </figcaption>
     </figure>
-    <div class="etiqueta-preco">
-      <strong>R$ 37,00</strong>
-      <small>Pacotes a partir deste valor</small>
-      <small>Você paga uma vez só</small>
-    </div>
     <a class="acao" href="#a-oferta" id="acao-topo">Quero as 120 obras sacras 👉</a>
     <ul class="garantias">
       <li>PDF no seu e-mail logo após a compra</li>
@@ -615,7 +610,6 @@ if (PIXEL_ID) {
 </footer>
 
 <aside class="compra guardada" id="compra" aria-label="Comprar">
-  <p>A partir de<strong>R$ 37,00</strong>pagamento único</p>
   <a class="acao" href="#a-oferta">ESCOLHER MINHA COLEÇÃO</a>
 </aside>
 <button class="descer" id="descer" type="button" hidden>👇 Desça para ver a Galeria Completa</button>
