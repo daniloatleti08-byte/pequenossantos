@@ -6,7 +6,7 @@
 <title>Pequenos Santos, Grandes Obras · 120 obras sacras para colorir</title>
 <meta name="description" content="120 obras sacras para imprimir e colorir pelas letras, com história e oração curtinha. Para crianças de 4 a 10 anos.">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,600&family=Nunito:wght@500;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ---------- base ---------- */
 :root {
@@ -22,7 +22,7 @@
   --lilas: #e9eef7; /* véu azul-marinho bem claro */
   --linha: #e3d9c3;
   --texto-suave: #5b6378;
-  --titulo: "Baloo 2", sans-serif;
+  --titulo: "Marcellus", Georgia, serif;
   --raio: 20px;
 }
 *, *::before, *::after { box-sizing: border-box; }
@@ -33,7 +33,7 @@ body {
   margin: 0;
   background: #e8dfca; /* moldura quente ao redor da página */
   color: var(--uva-noite);
-  font: 500 16px/1.5 "Nunito", sans-serif;
+  font: 500 16px/1.5 "Quicksand", sans-serif;
   text-align: center;
 }
 main, .rodape { max-width: 520px; margin-inline: auto; }
@@ -89,7 +89,7 @@ time { font-variant-numeric: tabular-nums; font-weight: 800; }
 .fileira { --pagina: min(100vw, 520px); --item: calc(var(--pagina) * .8); }
 .fileira { display: flex; gap: 12px; margin-inline: -20px; padding: 4px calc((var(--pagina) - var(--item)) / 2) 14px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: #a9b4d0 transparent; }
 .fileira > * { flex: 0 0 auto; scroll-snap-align: center; }
-.folha { padding: 0; border: 1px solid var(--linha); border-radius: 12px; background: #fff; overflow: hidden; width: var(--item); cursor: zoom-in; font: 700 14px "Nunito", sans-serif; color: var(--uva); }
+.folha { padding: 0; border: 1px solid var(--linha); border-radius: 12px; background: #fff; overflow: hidden; width: var(--item); cursor: zoom-in; font: 700 14px "Quicksand", sans-serif; color: var(--uva); }
 .folha span { display: block; padding: 8px; }
 
 /* ---------- caminho ---------- */
@@ -141,7 +141,7 @@ time { font-variant-numeric: tabular-nums; font-weight: 800; }
 .lista-certa li { padding: 5px 0; border-bottom: 1px dashed var(--linha); }
 .lista-certa li::before { content: "✓ "; color: var(--agua); font-weight: 800; }
 .valor { font: 700 50px/1 var(--titulo); color: var(--agua); }
-.valor small { display: block; font: 700 14px/1.6 "Nunito", sans-serif; color: var(--texto-suave); }
+.valor small { display: block; font: 700 14px/1.6 "Quicksand", sans-serif; color: var(--texto-suave); }
 .pacote--cheio > img { border-radius: 14px; }
 .sala { background: var(--agua-clara); border-radius: 16px; padding: 14px; display: grid; gap: 12px; }
 .sala h4 { margin: 0; font: 700 20px var(--titulo); color: var(--agua); }
@@ -178,8 +178,8 @@ time { font-variant-numeric: tabular-nums; font-weight: 800; }
 .compra.guardada { translate: 0 110%; visibility: hidden; }
 .compra p { text-align: center; font-size: 12px; line-height: 1.25; color: var(--texto-suave); }
 .compra p strong { display: block; font: 700 21px/1.1 var(--titulo); color: var(--agua); white-space: nowrap; }
-.compra .acao { font: 800 clamp(12px, 3.7vw, 16px)/1.2 "Nunito", sans-serif; padding: 14px 4px; white-space: nowrap; box-shadow: none; }
-.descer { position: fixed; bottom: 20px; left: 50%; translate: -50%; z-index: 4; border: 0; border-radius: 12px; padding: 11px 16px; background: var(--uva); color: #fff; font: 700 14.5px "Nunito", sans-serif; white-space: nowrap; box-shadow: 0 6px 18px rgb(0 0 0 / .3); cursor: pointer; }
+.compra .acao { font: 800 clamp(12px, 3.7vw, 16px)/1.2 "Quicksand", sans-serif; padding: 14px 4px; white-space: nowrap; box-shadow: none; }
+.descer { position: fixed; bottom: 20px; left: 50%; translate: -50%; z-index: 4; border: 0; border-radius: 12px; padding: 11px 16px; background: var(--uva); color: #fff; font: 700 14.5px "Quicksand", sans-serif; white-space: nowrap; box-shadow: 0 6px 18px rgb(0 0 0 / .3); cursor: pointer; }
 
 /* ---------- janelas ---------- */
 dialog { border: 0; padding: 0; color: inherit; }
@@ -199,7 +199,7 @@ dialog::backdrop { background: rgb(16 24 50 / .86); }
 .roda::before { content: ""; position: absolute; z-index: 2; left: 50%; top: -12px; translate: -50%; border: 14px solid transparent; border-top: 26px solid var(--uva-noite); border-bottom: 0; }
 .disco { position: absolute; inset: 0; border-radius: 50%; border: 6px solid var(--uva-noite); background: conic-gradient(#f0b93a 0 60deg, #1d2f66 0 120deg, #9e2b2f 0 180deg, #fbf1da 0 240deg, #22694a 0 300deg, #2c5fa8 0); transition: rotate 4s cubic-bezier(.12, .7, .1, 1); }
 .disco span { position: absolute; left: 50%; top: 50%; width: 86px; margin-left: -43px; height: 46%; transform-origin: 50% 0; transform: rotate(calc(var(--i) * 60deg + 210deg)); display: flex; align-items: flex-end; justify-content: center; }
-.disco b { transform: rotate(180deg); padding-top: 8px; font: 800 13px/1.15 "Nunito", sans-serif; color: #fff; }
+.disco b { transform: rotate(180deg); padding-top: 8px; font: 800 13px/1.15 "Quicksand", sans-serif; color: #fff; }
 .disco span:nth-child(3n + 1) b { color: var(--uva-noite); }
 .eixo { position: absolute; inset: 0; margin: auto; width: 30px; height: 30px; border-radius: 50%; background: #fff; border: 6px solid var(--uva-noite); }
 .recusa { font-size: 13.5px; color: var(--texto-suave); }
@@ -219,7 +219,7 @@ dialog::backdrop { background: rgb(16 24 50 / .86); }
   --uva:#1b2a5e; --uva-noite:#101c42; --pitanga:#9c3b2e; --tangerina:#b34a2e;
   --tangerina-sombra:#7e3018; --dourado:#c19a2e; --dourado-claro:#e8cf8a;
   --pessego:#faf1dc; --lilas:#eef0f8; --linha:#e6d9ba; --texto-suave:#5d6178;
-  --titulo:"Fraunces",Georgia,serif; --raio:22px;
+  --titulo:"Marcellus",Georgia,serif; --raio:22px;
 }
 body{background:linear-gradient(180deg,#e9dfc6,#dccdaa)}
 main{background:linear-gradient(180deg,#fffdf6,#fff 220px)}
@@ -233,7 +233,7 @@ h2::after{content:"";display:block;width:64px;height:5px;margin:12px auto 0;bord
   radial-gradient(420px 240px at 50% -60px,rgb(232 207 138/.55),transparent 70%),
   linear-gradient(var(--pessego),#fffdf6 72%)}
 .marca{font-size:26px;font-weight:900}
-.marca::before{content:"✝";display:grid;place-items:center;width:38px;height:38px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;
+.marca::before{content:"";display:grid;place-items:center;width:38px;height:38px;border-radius:50% 50% 50% 50%/62% 62% 38% 38%;
   background:linear-gradient(180deg,var(--dourado-claro),var(--dourado));color:var(--uva-noite);font-size:19px;
   box-shadow:0 3px 10px rgb(193 154 46/.45)}
 .abertura h1{font-size:clamp(29px,8.4vw,38px);font-weight:900}
@@ -380,6 +380,36 @@ h3{font-weight:700}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .revelar{opacity:1;transform:none}
 }
+
+/* ===== correção Danilo: fonte diferenciada, topo sólido, banner de primeira dobra ===== */
+:root{--titulo:"Marcellus",Georgia,serif}
+body{font-family:"Quicksand",sans-serif;font-weight:600}
+h1,h2,h3,.marca,.folha span,.cena strong,.sala strong,.relato blockquote{font-family:var(--titulo);font-weight:400;letter-spacing:.015em}
+h2{font-size:clamp(27px,7.8vw,35px);line-height:1.18}
+.acao,.compra .acao{font-family:"Quicksand",sans-serif;font-weight:700;letter-spacing:.01em}
+.prazo{background:var(--uva-noite);color:#f3e5bd;animation:none;border-bottom:3px solid var(--dourado);
+  font-size:13.5px;letter-spacing:.06em;text-transform:uppercase;padding:10px 12px}
+.marca::before{content:"";width:13px;height:13px;border-radius:3px;transform:rotate(45deg);
+  background:linear-gradient(135deg,var(--dourado-claro),var(--dourado));
+  box-shadow:0 3px 10px rgb(193 154 46/.5)}
+.marca::after{content:"";width:13px;height:13px;border-radius:3px;transform:rotate(45deg);
+  background:linear-gradient(135deg,var(--dourado-claro),var(--dourado));
+  box-shadow:0 3px 10px rgb(193 154 46/.5)}
+.banner{position:relative;width:min(100%,460px);margin-inline:auto;border-radius:999px 999px 28px 28px;
+  overflow:hidden;border:5px solid #fff;outline:2px solid var(--dourado);outline-offset:-13px;
+  box-shadow:0 30px 58px rgb(27 42 94/.34),0 10px 22px rgb(156 59 46/.2);text-align:left}
+.banner img{width:100%;aspect-ratio:4/5.1;object-fit:cover;object-position:50% 34%}
+.banner-texto{position:absolute;inset:auto 0 0;display:grid;gap:9px;padding:74px 22px 22px;color:#fff;
+  background:linear-gradient(180deg,transparent,rgb(16 28 66/.62) 38%,rgb(16 28 66/.94) 78%)}
+.banner-selo{justify-self:start;background:linear-gradient(90deg,var(--dourado-claro),#f6e3ac);color:#6d520c;
+  border-radius:99px;padding:5px 13px;font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;
+  box-shadow:0 6px 16px rgb(0 0 0/.3)}
+.banner-texto h1{color:#fff;font-size:clamp(28px,8vw,37px);line-height:1.14;text-shadow:0 2px 14px rgb(0 0 0/.45)}
+.banner-texto p{font-size:15.5px;line-height:1.45;color:#f7ecd2;text-shadow:0 1px 8px rgb(0 0 0/.5)}
+.banner-checks{display:flex;flex-wrap:wrap;gap:7px}
+.banner-checks li{border:1.5px solid rgb(232 207 138/.85);border-radius:99px;padding:4px 11px;
+  font-size:12.5px;font-weight:700;color:#fff;background:rgb(16 28 66/.45);backdrop-filter:blur(4px)}
+.banner-checks li::before{content:"✓ ";color:var(--dourado-claro);font-weight:700}
 </style>
 <!-- Pixel da Meta: coloque o número do seu pixel entre as aspas de PIXEL_ID. Vazio, não rastreia nada. -->
 <script>
@@ -394,13 +424,23 @@ if (PIXEL_ID) {
 <body>
 
 <main>
-  <p class="prazo">✝️ 120 obras sacras em PDF · você paga uma vez só</p>
+  <p class="prazo">120 obras sacras em PDF · você paga uma vez só</p>
 
   <header class="abertura">
     <div class="marca"><div>Pequenos Santos, <span>Grandes Obras</span></div></div>
-    <img src="img/hero-pequenos-santos.jpg" width="562" height="1000" alt="Mãe e filha colorindo juntas, de perto, a ficha de Nossa Senhora Aparecida">
-    <h1>Seu filho conhece Jesus, Maria e os santos enquanto pinta</h1>
-    <p class="apoio">120 obras sacras para imprimir e colorir pelas letras, com história e oração curtinha em cada ficha.</p>
+    <figure class="banner">
+      <img src="img/hero-pequenos-santos.jpg" width="562" height="1000" alt="Mãe e filha colorindo juntas, de perto, a ficha de Nossa Senhora Aparecida">
+      <figcaption class="banner-texto">
+        <span class="banner-selo">120 obras sacras para colorir pelas letras</span>
+        <h1>Seu filho conhece Jesus, Maria e os santos enquanto pinta</h1>
+        <p>História e oração curtinha em cada ficha, em PDF para imprimir em casa.</p>
+        <ul class="banner-checks">
+          <li>4 a 10 anos</li>
+          <li>Impressão ilimitada</li>
+          <li>7 dias de garantia</li>
+        </ul>
+      </figcaption>
+    </figure>
     <div class="etiqueta-preco">
       <strong>R$ 37,00</strong>
       <small>Pacotes a partir deste valor</small>
@@ -417,8 +457,8 @@ if (PIXEL_ID) {
     <ul class="vantagens">
       <li><span class="emoji">🖨️</span><div><h3>Imprima em casa</h3><p>Folha A4 deitada, na sua impressora ou na papelaria.</p></div></li>
       <li><span class="emoji">🔤</span><div><h3>Cores de A a H</h3><p>A criança acha a letra na legenda e pinta com a cor certa.</p></div></li>
-      <li><span class="emoji">🙏</span><div><h3>História e oração</h3><p>A passagem ou a vida do santo, uma oração e 3 curiosidades.</p></div></li>
-      <li><span class="emoji">⛪</span><div><h3>4 trilhas da fé</h3><p>Do Antigo Testamento às igrejas do Brasil.</p></div></li>
+      <li><span class="emoji">📖</span><div><h3>História e oração</h3><p>A passagem ou a vida do santo, uma oração e 3 curiosidades.</p></div></li>
+      <li><span class="emoji">🗺️</span><div><h3>4 trilhas da fé</h3><p>Do Antigo Testamento às igrejas do Brasil.</p></div></li>
     </ul>
   </header>
 
@@ -481,10 +521,10 @@ if (PIXEL_ID) {
     <img src="img/capa-pequenos-santos.jpg" width="1100" height="825" loading="lazy" alt="Capa da coleção Pequenos Santos, Grandes Obras" style="border-radius:20px">
     <p>São 120 obras de mestres como Giotto, Leonardo, Rafael, Aleijadinho e Mestre Ataíde, tratadas com reverência e divididas em 4 trilhas.</p>
     <ul class="pontos">
-      <li>✝️ Vida de Jesus: 40 obras, da Anunciação a Pentecostes</li>
-      <li>🌹 Maria e os Santos: 25 obras, com Aparecida, São José e São Francisco</li>
-      <li>🕊️ Antigo Testamento e Criação: 25 obras, com Noé, Moisés e Davi</li>
-      <li>⛪ Arte Sacra Brasileira e Igrejas: 30 obras, de Ouro Preto a Aparecida</li>
+      <li>Vida de Jesus: 40 obras, da Anunciação a Pentecostes</li>
+      <li>Maria e os Santos: 25 obras, com Aparecida, São José e São Francisco</li>
+      <li>Antigo Testamento e Criação: 25 obras, com Noé, Moisés e Davi</li>
+      <li>Arte Sacra Brasileira e Igrejas: 30 obras, de Ouro Preto a Aparecida</li>
     </ul>
   </section>
 
